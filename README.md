@@ -1,3 +1,5 @@
+> **Fork note:** This repository is a fork of [LoveRain1997/h3-prompt-journal](https://github.com/LoveRain1997/h3-prompt-journal). The upstream documentation below is preserved; see the upstream repository for current releases and support.
+
 <div align="center">
 
 <img src="docs/images/banner.jpg" width="720" alt="H3 Prompt Journal Banner">
